@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Electrónica, Joyería y Ropa</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <!-- Tu CSS personalizado -->
+        <link rel="stylesheet" href="index.css">
+        <style>
+            /* Fondo animado para el hero */
+            .parallax {
+                background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80');
+                min-height: 400px;
+                background-attachment: fixed;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                filter: none;
+            }
+            .parallax h1 {
+                color: #fff;
+                background: rgba(0,0,0,0.6);
+                padding: 30px 60px;
+                border-radius: 10px;
+                font-size: 3rem;
+            }
+        </style>
+</head>
+<body class="body-bg-animated">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-dark-custom">
+      <a class="navbar-brand" href="#">TechShop</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre Nosotros</a></li>
+        </ul>
+        <form class="form-inline mx-3">
+          <div class="input-group">
+            <input type="text" class="form-control search-input" id="searchInput" placeholder="Buscar productos...">
+            <div class="input-group-append">
+              <button class="btn btn-outline-light" type="button" id="searchBtn" title="Buscar">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <span class="sr-only">Buscar</span>
+              </button>
+            </div>
+          </div>
+        </form>
+        <div class="navbar-text d-flex align-items-center ml-auto">
+          <div class="cart-icon-container mr-3" id="cartIcon" data-toggle="modal" data-target="#cartModal">
+            <i class="fas fa-shopping-cart text-white"></i>
+            <span id="cart-badge" class="cart-badge">0</span>
+          </div>
+          <img src="https://cdn.jsdelivr.net/gh/feathericons/feather/icons/cpu.svg" alt="Tech Logo" class="logo-tech d-none d-lg-block" title="TechShop Logo">
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="parallax" id="hero">
+        <div class="hero-flex-center">
+            <h1 class="hero-title-bg mb-3">Bienvenido a TechShop</h1>
+            <p class="lead text-center lead-custom slogan-bg">
+                Tu tienda de confianza en electrónica, joyería y ropa. Calidad, innovación y estilo en un solo lugar.
+            </p>
+        </div>
+    </section>
+
+
+
+    <!-- Categorías -->
+    <section class="content-section" id="categorias">
+        <h2>Categorías de Productos</h2>
+        <div class="row text-center">
+            <!-- Electrónica -->
+            <div class="col-md-3 mb-4 product-card" data-category="electronica" data-name="laptop gaming smartphone">
+                <div class="card h-100">
+                        <img src="img/electronica.jpg" class="card-img-top" alt="Electrónica">
+                    <div class="card-body">
+                        <h5 class="card-title">Electrónica</h5>
+                        <p class="card-text">Laptops, smartphones, accesorios y más.</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <span class="ml-1">(4.8)</span>
+                        </div>
+                        <a href="catalogo.html?cat=electronica" class="btn btn-info btn-sm mt-2">Ver productos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Joyería -->
+            <div class="col-md-3 mb-4 product-card" data-category="joyeria" data-name="collar anillo oro plata">
+                <div class="card h-100">
+                        <img src="img/joyeria.jpg" class="card-img-top" alt="Joyería">
+                    <div class="card-body">
+                        <h5 class="card-title">Joyería</h5>
+                        <p class="card-text">Collares, anillos y piezas exclusivas.</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="far fa-star text-warning"></i>
+                            <span class="ml-1">(4.2)</span>
+                        </div>
+                        <a href="catalogo.html?cat=joyeria" class="btn btn-info btn-sm mt-2">Ver productos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Ropa de Hombre -->
+            <div class="col-md-3 mb-4 product-card" data-category="ropa-hombre" data-name="camisa pantalon traje">
+                <div class="card h-100">
+                        <img src="img/ropa de hombre.jpg" class="card-img-top" alt="Ropa de Hombre">
+                    <div class="card-body">
+                        <h5 class="card-title">Ropa de Hombre</h5>
+                        <p class="card-text">Moda y estilo para caballeros.</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <span class="ml-1">(4.9)</span>
+                        </div>
+                        <a href="catalogo.html?cat=ropa-hombre" class="btn btn-info btn-sm mt-2">Ver productos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Ropa de Mujer -->
+            <div class="col-md-3 mb-4 product-card" data-category="ropa-mujer" data-name="vestido blusa falda">
+                <div class="card h-100">
+                        <img src="img/ropa de mujer.jpg" class="card-img-top" alt="Ropa de Mujer">
+                    <div class="card-body">
+                        <h5 class="card-title">Ropa de Mujer</h5>
+                        <p class="card-text">Tendencias y elegancia para ellas.</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="far fa-star text-warning"></i>
+                            <span class="ml-1">(4.3)</span>
+                        </div>
+                        <a href="catalogo.html?cat=ropa-mujer" class="btn btn-info btn-sm mt-2">Ver productos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="content-section" id="testimonios">
+        <h2>Testimonios de Clientes</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <blockquote class="blockquote bg-dark text-white p-4 rounded shadow-sm h-100">
+                    <p class="mb-2">"Excelente atención y productos de calidad. ¡Recomiendo TechShop a todos mis amigos!"</p>
+                    <footer class="blockquote-footer text-white-50">Ana Gómez</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4 mb-4">
+                <blockquote class="blockquote bg-dark text-white p-4 rounded shadow-sm h-100">
+                    <p class="mb-2">"Compré una laptop y llegó rápido y en perfecto estado. Muy satisfecho."</p>
+                    <footer class="blockquote-footer text-white-50">Carlos Ruiz</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4 mb-4">
+                <blockquote class="blockquote bg-dark text-white p-4 rounded shadow-sm h-100">
+                    <p class="mb-2">"La joyería es hermosa y la ropa muy cómoda. ¡Volveré a comprar!"</p>
+                    <footer class="blockquote-footer text-white-50">Lucía Fernández</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="content-section" id="contacto">
+        <form>
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com" required>
+            </div>
+            <!-- Eliminado campo de correo electrónico -->
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-info">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Espacio antes del footer -->
+    <div class="spacer-40"></div>
+
+    <!-- Footer -->
+    <footer class="text-center footer-custom">
+        <div class="mb-2">
+            <strong>Teléfono:</strong> +506 8765 4321<br>
+            <strong>Correo Electrónico:</strong> <a href="mailto:contacto@techshop.cr" class="footer-mail-link">contacto@techshop.cr</a><br>
+            <strong>Dirección:</strong> Avenida Central 456, Barrio Innovación, San José, Costa Rica, C.P. 10101
+        </div>
+        <div class="mb-2">
+            <strong>Síguenos en redes sociales:</strong><br>
+            <a href="https://facebook.com/techshopcr" target="_blank" rel="noopener" class="mr-2">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" class="footer-social-icon"> Facebook
+            </a>
+            <a href="https://twitter.com/techshopcr" target="_blank" rel="noopener" class="mr-2">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter" class="footer-social-icon"> Twitter
+            </a>
+            <a href="https://instagram.com/techshopcr" target="_blank" rel="noopener">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" class="footer-social-icon"> Instagram
+            </a>
+        </div>
+        TechShop &copy; 2025 | Derechos reservados por Kenneth Brenes Pana
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal fade" id="cartModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-shopping-cart mr-2"></i>Carrito de Compras
+                    </h5>
+                    <button type="button" class="close text-white" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div id="cartItems">
+                        <p class="text-center text-muted">Tu carrito está vacío</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="w-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5>Total: $<span id="cartTotal">0.00</span></h5>
+                        </div>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Continuar Comprando</button>
+                        <button type="button" class="btn btn-success ml-2" id="checkoutBtn">
+                            <i class="fas fa-credit-card mr-1"></i>Proceder al Pago
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Signup Modal -->
+    <div class="modal fade" id="newsletterModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-envelope mr-2"></i>Suscríbete a nuestro Newsletter
+                    </h5>
+                    <button type="button" class="close text-white" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>Recibe ofertas exclusivas y noticias sobre nuevos productos.</p>
+                    <form id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="newsletterEmail" placeholder="tu@email.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS, Popper.js, and jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos | TechShop</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="body-bg-animated">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-dark-custom">
+      <a class="navbar-brand" href="index.html">TechShop</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#hero">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#categorias">Categorías</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#testimonios">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contacto">Contacto</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="catalogo.html">Catálogos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Sobre Nosotros</a>
+          </li>
+        </ul>
+        <span class="navbar-text d-none d-lg-block ml-auto">
+        <div class="navbar-text d-flex align-items-center ml-auto">
+            <div class="cart-icon-container mr-3" id="cartIcon" data-toggle="modal" data-target="#cartModal">
+                <i class="fas fa-shopping-cart text-white"></i>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/feathericons/feather/icons/cpu.svg" alt="Tech Logo" class="logo-tech d-none d-lg-block" title="TechShop Logo">
+        </div>
+      </div>
+    </nav>
+
+    <section class="content-section" id="catalogo">
+        <h2 class="text-center mb-5 catalogo-title">Catálogo de Productos</h2>
+        <div class="container">
+            <div class="row justify-content-center">
+                <!-- Electrónica -->
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/laptop hp.jpg" alt="Laptop HP" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Laptop HP 15.6"</h5>
+                            <p class="catalogo-amazon-price" data-price="399000">₡399,000</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="1" data-name="Laptop HP 15.6" data-price="399000">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                                <img src="img 2/smartphone samsung.jpg" alt="Smartphone Samsung" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Smartphone Samsung Galaxy</h5>
+                            <p class="catalogo-amazon-price" data-price="299000">₡299,000</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="2" data-name="Smartphone Samsung Galaxy" data-price="299000">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/auriculares bluetooth.jpg" alt="Auriculares Bluetooth" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Auriculares Bluetooth</h5>
+                            <p class="catalogo-amazon-price" data-price="29900">₡29,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="3" data-name="Auriculares Bluetooth" data-price="29900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Joyería -->
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                                <img src="img 2/collar de plata.jpg" alt="Collar de plata" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Collar de plata</h5>
+                            <p class="catalogo-amazon-price" data-price="19900">₡19,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="4" data-name="Collar de plata" data-price="19900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/anillo de oro.jpg" alt="Anillo de oro" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Anillo de oro</h5>
+                            <p class="catalogo-amazon-price" data-price="49900">₡49,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="5" data-name="Anillo de oro" data-price="49900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/pulsera elegante.jpg" alt="Pulsera elegante" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Pulsera elegante</h5>
+                            <p class="catalogo-amazon-price" data-price="14900">₡14,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="6" data-name="Pulsera elegante" data-price="14900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Ropa de Hombre -->
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                                <img src="img 2/camisa casual.jpg" alt="Camisa casual" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Camisa casual</h5>
+                            <p class="catalogo-amazon-price" data-price="12900">₡12,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="7" data-name="Camisa casual" data-price="12900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/pantalon de mezclilla.jpg" alt="Pantalón de mezclilla" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Pantalón de mezclilla</h5>
+                            <p class="catalogo-amazon-price" data-price="18900">₡18,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="8" data-name="Pantalón de mezclilla" data-price="18900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/chaqueta deportiva.jpg" alt="Chaqueta deportiva" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Chaqueta deportiva</h5>
+                            <p class="catalogo-amazon-price" data-price="29900">₡29,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="9" data-name="Chaqueta deportiva" data-price="29900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Ropa de Mujer -->
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                                <img src="img 2/vestido de verano.jpg" alt="Vestido de verano" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Vestido de verano</h5>
+                            <p class="catalogo-amazon-price" data-price="16900">₡16,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="10" data-name="Vestido de verano" data-price="16900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/blusa elegante.jpg" alt="Blusa elegante" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Blusa elegante</h5>
+                            <p class="catalogo-amazon-price" data-price="11900">₡11,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="11" data-name="Blusa elegante" data-price="11900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="catalogo-amazon-card">
+                            <img src="img 2/falda moderna.jpg" alt="Falda moderna" class="catalogo-amazon-img">
+                        <div class="catalogo-amazon-body">
+                            <h5 class="catalogo-amazon-title">Falda moderna</h5>
+                            <p class="catalogo-amazon-price" data-price="13900">₡13,900</p>
+                            <button class="btn btn-warning btn-block btn-sm add-to-cart" data-id="12" data-name="Falda moderna" data-price="13900">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center footer-custom">
+        <div class="mb-2">
+            <strong>Teléfono:</strong> +506 8765 4321<br>
+            <strong>Correo Electrónico:</strong> <a href="mailto:contacto@techshop.cr" class="footer-mail-link">contacto@techshop.cr</a><br>
+            <strong>Dirección:</strong> Avenida Central 456, Barrio Innovación, San José, Costa Rica, C.P. 10101
+        </div>
+        TechShop &copy; 2025 | Derechos reservados por Kenneth Brenes Pana
+    </footer>
+    <!-- Bootstrap JS, Popper.js, jQuery y funciones globales -->
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <script src="index.js"></script>
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.add-to-cart').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const product = {
+                        id: parseInt(btn.getAttribute('data-id')),
+                        name: btn.getAttribute('data-name'),
+                        price: parseInt(btn.getAttribute('data-price'))
+                    };
+                    cart.addItem(product);
+                });
+            });
+        });
+        </script>
+</body>
+</html>
